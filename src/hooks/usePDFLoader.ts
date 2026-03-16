@@ -83,7 +83,9 @@ export function usePDFLoader() {
                 await page.render({
                     canvasContext: ctx,
                     viewport: scaledViewport,
+                    canvas: canvas,
                 }).promise
+
 
                 // Cache the rendered page
                 const cacheCanvas = document.createElement('canvas')
